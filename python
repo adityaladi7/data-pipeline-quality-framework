@@ -1,0 +1,22 @@
+cd data_quality_framework
+
+git init
+git add .
+git commit -m "Initial commit: Data Pipeline Quality Framework"
+
+git remote add origin https://github.com/adityaladi7/data-pipeline-quality-framework.git
+git branch -M main
+git push -u origin main
+```
+
+---
+
+**Step 3: Add a `.gitignore` before pushing**
+
+You don't want to push the SQLite database file. Create a `.gitignore` in the project folder:
+```
+data/pipeline.db
+__pycache__/
+*.pyc
+.DS_Store
+reports/report.html
